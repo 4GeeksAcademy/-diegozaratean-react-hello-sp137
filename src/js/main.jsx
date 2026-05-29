@@ -12,9 +12,13 @@ import '../styles/index.css'
 import Home from './components/Home';
 //4. Imoprtar componente
 import Contact from './components/Contact';
+
+//4. importar comopnente donde lo voy. ausar
+
+//5. usar el componente
 //5. Usar comoponente
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <Contact/>
+    <Home/>
   </React.StrictMode>,
 )
